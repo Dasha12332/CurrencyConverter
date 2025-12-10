@@ -1,0 +1,28 @@
+﻿# Built files and directories
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Generated files
+*.log
+*.hprof
+*.orig
+
+# IDE and environment files
+.idea/
+*.iml
+.gradle/
+local.properties
+.DS_Store
+
+# Gradle cache
+.cache/
+
+# Signing files (NEVER COMMIT!)
+*.keystore
+*.jks
+
+# OS files
+Thumbs.db
